@@ -406,6 +406,9 @@ p {
 }
 
 .product__name {
+  width: 100%;
+  padding-inline: 4px;
+  text-align: left;
   font-family: var(--font-display);
   font-size: 17px;
   font-weight: 700;
@@ -413,8 +416,10 @@ p {
 
 .product__meta {
   display: flex;
-  align-items: center;
-  gap: 18px;
+  align-items: baseline;
+  gap: 20px;
+  width: 100%;
+  padding-inline: 4px;
   font-size: 13px;
   color: var(--color-gray);
 }
@@ -422,6 +427,14 @@ p {
 .product__rating {
   color: var(--color-dark);
   font-weight: 600;
+}
+
+/* fiyat sağa yaslanır, puan ve adet solda kalır */
+.product__price {
+  margin-left: auto;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-dark);
 }
 
 /* --- sipariş bölümü ---------------------------------------------- */
