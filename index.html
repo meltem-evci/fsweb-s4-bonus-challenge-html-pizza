@@ -4,7 +4,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Teknolojik Yemekler - Sıcacık pizzanız kapınızda. İstediğiniz boyutta, dilediğiniz hamurla siparişinizi verin." />
   <link rel="icon" type="image/svg+xml" href="./workintech.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,113 +11,151 @@
     href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Quattrocento:wght@400;700&family=Roboto+Condensed:wght@400;700&family=Satisfy&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
-  <title>Teknolojik Yemekler | Pizza Siparişi</title>
+  <title>Teknolojik Yemekler</title>
 </head>
 
 <body>
   <header class="hero">
-    <div class="hero__inner container">
-      <a class="hero__logo" href="#" aria-label="Teknolojik Yemekler ana sayfa">
+    <div class="hero__inner">
+      <a class="hero__logo" href="#">
         <img src="./public/assets/iteration-1/logo.svg" alt="Teknolojik Yemekler" />
       </a>
 
-      <div class="hero__content">
+      <div class="hero__text">
         <p class="hero__kicker">Fırsatı Kaçırma</p>
         <h1 class="hero__title">KOD ACIKTIRIR<br />PİZZA, DOYURUR</h1>
         <a class="btn btn--primary" href="#siparis">ACIKTIM</a>
       </div>
-
-      <nav class="hero__nav" aria-label="Menü">
-        <ul class="menu">
-          <li>
-            <a href="#siparis" class="menu__link">
-              <img src="./public/assets/iteration-2/icons/1.svg" alt="" width="42" height="42" />
-              <span>YENİ! Kore</span>
-            </a>
-          </li>
-          <li>
-            <a href="#siparis" class="menu__link">
-              <img src="./public/assets/iteration-2/icons/2.svg" alt="" width="42" height="42" />
-              <span>Pizza</span>
-            </a>
-          </li>
-          <li>
-            <a href="#siparis" class="menu__link">
-              <img src="./public/assets/iteration-2/icons/3.svg" alt="" width="42" height="42" />
-              <span>Burger</span>
-            </a>
-          </li>
-          <li>
-            <a href="#siparis" class="menu__link">
-              <img src="./public/assets/iteration-2/icons/4.svg" alt="" width="42" height="42" />
-              <span>Kızartmalar</span>
-            </a>
-          </li>
-          <li>
-            <a href="#siparis" class="menu__link">
-              <img src="./public/assets/iteration-2/icons/5.svg" alt="" width="42" height="42" />
-              <span>Fast Food</span>
-            </a>
-          </li>
-          <li>
-            <a href="#siparis" class="menu__link">
-              <img src="./public/assets/iteration-2/icons/6.svg" alt="" width="42" height="42" />
-              <span>Gazlı İçecek</span>
-            </a>
-          </li>
-        </ul>
-      </nav>
     </div>
   </header>
 
-  <main>
-    <section class="cta container" aria-label="Kampanyalar">
-      <article class="cta__card cta__card--pizza">
-        <h2 class="cta__title">
-          Özel<br />Lezzetus
-        </h2>
-                <a class="btn btn--light" href="#siparis">SİPARİŞ VER</a>
-      </article>
+  <nav class="navbar" aria-label="Menü">
+    <ul class="navbar__list">
+      <li>
+        <a class="navbar__link" href="#siparis">
+          <img src="./public/assets/iteration-2/icons/1.svg" alt="" width="26" height="26" />
+          <span>YENİ! Kore</span>
+        </a>
+      </li>
+      <li>
+        <a class="navbar__link" href="#siparis">
+          <img src="./public/assets/iteration-2/icons/2.svg" alt="" width="26" height="26" />
+          <span>Pizza</span>
+        </a>
+      </li>
+      <li>
+        <a class="navbar__link" href="#siparis">
+          <img src="./public/assets/iteration-2/icons/3.svg" alt="" width="26" height="26" />
+          <span>Burger</span>
+        </a>
+      </li>
+      <li>
+        <a class="navbar__link" href="#siparis">
+          <img src="./public/assets/iteration-2/icons/4.svg" alt="" width="26" height="26" />
+          <span>Kızartmalar</span>
+        </a>
+      </li>
+      <li>
+        <a class="navbar__link" href="#siparis">
+          <img src="./public/assets/iteration-2/icons/5.svg" alt="" width="26" height="26" />
+          <span>Fast Food</span>
+        </a>
+      </li>
+      <li>
+        <a class="navbar__link" href="#siparis">
+          <img src="./public/assets/iteration-2/icons/6.svg" alt="" width="26" height="26" />
+          <span>Gazlı İçecek</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
 
-      <article class="cta__card cta__card--burger">
-        <h2 class="cta__title cta__title--sm">Hackathon<br />Burger Menü</h2>
+  <main class="page">
+    <section class="banners" aria-label="Kampanyalar">
+      <article class="banner banner--lezzetus">
+        <h2 class="banner__title">Özel<br />Lezzetus</h2>
+        <p class="banner__text">Position: Absolute Acı Burger</p>
         <a class="btn btn--light" href="#siparis">SİPARİŞ VER</a>
       </article>
 
-      <article class="cta__card cta__card--courier">
-        <h2 class="cta__title cta__title--sm">
-          Çoooook <span class="cta__title-accent">hızlı</span><br />npm gibi kurye
+      <article class="banner banner--burger">
+        <h2 class="banner__title banner__title--sm">Hackathon<br />Burger Menü</h2>
+        <a class="btn btn--light" href="#siparis">SİPARİŞ VER</a>
+      </article>
+
+      <article class="banner banner--kurye">
+        <h2 class="banner__title banner__title--sm">
+          <span class="banner__accent">Çoooook</span> hızlı<br />npm gibi kurye
         </h2>
-        <a class="btn btn--dark" href="#siparis">SİPARİŞ VER</a>
+        <a class="btn btn--light" href="#siparis">SİPARİŞ VER</a>
       </article>
     </section>
 
-    <section class="packages container" aria-labelledby="paketler-baslik">
-      <p class="section__kicker">en çok paketlenen menüler</p>
-      <h2 class="section__title" id="paketler-baslik">Acıktıran Kodlar</h2>
+    <section class="menu" aria-labelledby="menu-baslik">
+      <p class="section-kicker">en çok paketlenen menüler</p>
+      <h2 class="section-title" id="menu-baslik">Acıktıran Kodlara Doyuran Lezzetler</h2>
 
-      <ul class="packages__list">
-        <li class="package">
-          <img class="package__image" src="./public/assets/iteration-2/pictures/food-1.png" alt="Terminal Pizza" />
-          <h3 class="package__name">Terminal Pizza</h3>
-          <p class="package__meta">
-            <span class="package__rating">4.9</span>
+      <ul class="tabs">
+        <li>
+          <a class="tabs__link" href="#siparis">
+            <img src="./public/assets/iteration-2/icons/1.svg" alt="" width="22" height="22" />
+            <span>YENİ! Kore</span>
+          </a>
+        </li>
+        <li>
+          <a class="tabs__link tabs__link--active" href="#siparis">
+            <img src="./public/assets/iteration-2/icons/2.svg" alt="" width="22" height="22" />
+            <span>Pizza</span>
+          </a>
+        </li>
+        <li>
+          <a class="tabs__link" href="#siparis">
+            <img src="./public/assets/iteration-2/icons/3.svg" alt="" width="22" height="22" />
+            <span>Burger</span>
+          </a>
+        </li>
+        <li>
+          <a class="tabs__link" href="#siparis">
+            <img src="./public/assets/iteration-2/icons/4.svg" alt="" width="22" height="22" />
+            <span>Kızartmalar</span>
+          </a>
+        </li>
+        <li>
+          <a class="tabs__link" href="#siparis">
+            <img src="./public/assets/iteration-2/icons/5.svg" alt="" width="22" height="22" />
+            <span>Fast Food</span>
+          </a>
+        </li>
+        <li>
+          <a class="tabs__link" href="#siparis">
+            <img src="./public/assets/iteration-2/icons/6.svg" alt="" width="22" height="22" />
+            <span>Gazlı İçecek</span>
+          </a>
+        </li>
+      </ul>
+
+      <ul class="products">
+        <li class="product">
+          <img class="product__image" src="./public/assets/iteration-2/pictures/food-1.png" alt="Terminal Pizza" />
+          <h3 class="product__name">Terminal Pizza</h3>
+          <p class="product__meta">
+            <span class="product__rating">4.9</span>
             <span>(200)</span>
           </p>
         </li>
-        <li class="package">
-          <img class="package__image" src="./public/assets/iteration-2/pictures/food-2.png" alt="Margarita Pizza" />
-          <h3 class="package__name">Margarita</h3>
-          <p class="package__meta">
-            <span class="package__rating">4.8</span>
+        <li class="product">
+          <img class="product__image" src="./public/assets/iteration-2/pictures/food-2.png" alt="Margarita Pizza" />
+          <h3 class="product__name">Margarita</h3>
+          <p class="product__meta">
+            <span class="product__rating">4.8</span>
             <span>(150)</span>
           </p>
         </li>
-        <li class="package">
-          <img class="package__image" src="./public/assets/iteration-2/pictures/food-3.png" alt="Double Cheese Burger" />
-          <h3 class="package__name">Double Cheese Burger</h3>
-          <p class="package__meta">
-            <span class="package__rating">4.7</span>
+        <li class="product">
+          <img class="product__image" src="./public/assets/iteration-2/pictures/food-3.png" alt="Double Cheese Burger" />
+          <h3 class="product__name">Double Cheese Burger</h3>
+          <p class="product__meta">
+            <span class="product__rating">4.7</span>
             <span>(180)</span>
           </p>
         </li>
@@ -126,133 +163,125 @@
     </section>
 
     <section class="order" id="siparis" aria-labelledby="siparis-baslik">
-      <div class="order__inner container">
-        <p class="section__kicker section__kicker--left">Bu haftanın kaçmaz fırsatı!</p>
-        <h2 class="section__title section__title--left" id="siparis-baslik">Hemen Pizza Siparişi Ver!</h2>
-        <p class="order__lead">Formu doldur, fırından yeni çıkmış pizzan kapında olsun.</p>
+      <p class="section-kicker">Bu haftanın kaçmaz fırsatı!</p>
+      <h2 class="section-title section-title--left" id="siparis-baslik">Hemen Pizza Siparişi Ver!</h2>
 
-        <form class="order-form" action="#" method="post" novalidate>
-          <div class="order-form__row">
-            <fieldset class="fieldset">
-              <legend class="fieldset__legend">
-                Boyut Seç <span class="fieldset__required" aria-hidden="true">*</span>
-              </legend>
-              <div class="choice-group">
-                <label class="choice">
-                  <input type="radio" name="boyut" value="kucuk" required />
-                  <span class="choice__box">Küçük</span>
-                </label>
-                <label class="choice">
-                  <input type="radio" name="boyut" value="orta" required />
-                  <span class="choice__box">Orta</span>
-                </label>
-                <label class="choice">
-                  <input type="radio" name="boyut" value="buyuk" required />
-                  <span class="choice__box">Büyük</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <div class="field">
-              <label class="field__label" for="hamur">
-                Hamur Seç <span class="fieldset__required" aria-hidden="true">*</span>
+      <form class="order-form" action="#" method="post" novalidate>
+        <div class="order-form__row">
+          <fieldset class="fieldset">
+            <legend class="fieldset__legend">Boyut Seç <span class="fieldset__required">*</span></legend>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="boyut" value="kucuk" required />
+                <span class="option__label">Küçük</span>
               </label>
-              <div class="select-wrap">
-                <select id="hamur" name="hamur" required>
-                  <option value="" selected disabled>Hamur Kalınlığı</option>
-                  <option value="ince">İnce Hamur</option>
-                  <option value="klasik">Klasik Hamur</option>
-                  <option value="kalin">Kalın Hamur</option>
-                </select>
-              </div>
-            </div>
-          </div>
-
-          <fieldset class="fieldset fieldset--spaced">
-            <legend class="fieldset__legend">Ek Malzemeler</legend>
-            <p class="fieldset__hint">En fazla 10 malzeme seçebilirsiniz. 5₺</p>
-            <div class="choice-group choice-group--grid">
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="pepperoni" />
-                <span class="choice__box">Pepperoni</span>
+              <label class="option">
+                <input type="radio" name="boyut" value="orta" required />
+                <span class="option__label">Orta</span>
               </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="sosis" />
-                <span class="choice__box">Sosis</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="kanada-jambon" />
-                <span class="choice__box">Kanada Jambonu</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="tavuk-izgara" />
-                <span class="choice__box">Tavuk Izgara</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="sogan" />
-                <span class="choice__box">Soğan</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="domates" />
-                <span class="choice__box">Domates</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="misir" />
-                <span class="choice__box">Mısır</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="sucuk" />
-                <span class="choice__box">Sucuk</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="zeytin" />
-                <span class="choice__box">Zeytin</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="biber" />
-                <span class="choice__box">Biber</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="ananas" />
-                <span class="choice__box">Ananas</span>
-              </label>
-              <label class="choice">
-                <input type="checkbox" name="malzeme" value="mantar" />
-                <span class="choice__box">Mantar</span>
+              <label class="option">
+                <input type="radio" name="boyut" value="buyuk" required />
+                <span class="option__label">Büyük</span>
               </label>
             </div>
           </fieldset>
 
-          <div class="field field--spaced">
-            <label class="field__label" for="not">Sipariş Notu</label>
-            <textarea id="not" name="not" rows="3" placeholder="Siparişine eklemek istediğin bir not var mı?"></textarea>
+          <div class="field">
+            <label class="fieldset__legend" for="hamur">Hamur Seç <span class="fieldset__required">*</span></label>
+            <select class="select" id="hamur" name="hamur" required>
+              <option value="" selected disabled>Hamur Kalınlığı</option>
+              <option value="ince">İnce</option>
+              <option value="klasik">Klasik</option>
+              <option value="kalin">Kalın</option>
+            </select>
           </div>
+        </div>
 
-          <hr class="order-form__divider" />
-
-          <div class="order-form__footer">
-            <div class="summary">
-              <h3 class="summary__title">Sipariş Toplamı</h3>
-              <dl class="summary__list">
-                <div class="summary__item">
-                  <dt>Seçimler</dt>
-                  <dd>0.00₺</dd>
-                </div>
-                <div class="summary__item summary__item--total">
-                  <dt>Toplam</dt>
-                  <dd>0.00₺</dd>
-                </div>
-              </dl>
-            </div>
-            <button class="btn btn--primary order-form__submit" type="submit">SİPARİŞ VER</button>
+        <fieldset class="fieldset fieldset--gap">
+          <legend class="fieldset__legend">Ek Malzemeler</legend>
+          <p class="fieldset__hint">En fazla 10 malzeme seçebilirsiniz. 5₺</p>
+          <div class="options options--grid">
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="pepperoni" />
+              <span class="option__label">Pepperoni</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="sosis" />
+              <span class="option__label">Sosis</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="kanada-jambon" />
+              <span class="option__label">Kanada Jambonu</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="tavuk-izgara" />
+              <span class="option__label">Tavuk Izgara</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="sogan" />
+              <span class="option__label">Soğan</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="domates" />
+              <span class="option__label">Domates</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="misir" />
+              <span class="option__label">Mısır</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="sucuk" />
+              <span class="option__label">Sucuk</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="zeytin" />
+              <span class="option__label">Zeytin</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="biber" />
+              <span class="option__label">Biber</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="ananas" />
+              <span class="option__label">Ananas</span>
+            </label>
+            <label class="option">
+              <input type="checkbox" name="malzeme" value="mantar" />
+              <span class="option__label">Mantar</span>
+            </label>
           </div>
-        </form>
-      </div>
+        </fieldset>
+
+        <div class="field field--gap">
+          <label class="fieldset__legend" for="not">Sipariş Notu</label>
+          <textarea class="textarea" id="not" name="not" rows="3"
+            placeholder="Siparişine eklemek istediğin bir not var mı?"></textarea>
+        </div>
+
+        <hr class="order-form__divider" />
+
+        <div class="order-form__total">
+          <div class="summary">
+            <h3 class="summary__title">Sipariş Toplamı</h3>
+            <dl class="summary__list">
+              <div class="summary__item">
+                <dt>Seçimler</dt>
+                <dd>0.00₺</dd>
+              </div>
+              <div class="summary__item summary__item--total">
+                <dt>Toplam</dt>
+                <dd>0.00₺</dd>
+              </div>
+            </dl>
+          </div>
+          <button class="btn btn--primary order-form__button" type="submit">SİPARİŞ VER</button>
+        </div>
+      </form>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="footer__inner container">
+    <div class="footer__inner">
       <div class="footer__brand">
         <img class="footer__logo" src="./public/assets/iteration-2/footer/logo-footer.svg" alt="Teknolojik Yemekler" />
         <ul class="footer__contact">
@@ -275,7 +304,7 @@
         <h2 class="footer__heading">Menü</h2>
         <ul>
           <li><a href="#">Anasayfa</a></li>
-          <li><a href="#paketler-baslik">En Çok Paketlenenler</a></li>
+          <li><a href="#menu-baslik">En Çok Paketlenenler</a></li>
           <li><a href="#siparis">Sipariş</a></li>
           <li><a href="#">İletişim</a></li>
         </ul>
